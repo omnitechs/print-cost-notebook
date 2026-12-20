@@ -1,0 +1,14 @@
+{
+  "volumeCm3": 100,
+  "densityGcm3": 1.2,
+  "skinCm3": 20,
+  "infillPercent": 25,
+  "pricePerKg": 20,
+  "extraGrams": 2,
+  "hours": 2,
+  "watts": 100,
+  "pricePerKwh": 0.3,
+  "machinePerHour": 1,
+  "setup": 4,
+  "quantity": 2
+}

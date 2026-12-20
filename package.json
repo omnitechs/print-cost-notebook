@@ -1,0 +1,14 @@
+{
+  "name": "print-cost-notebook",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {}
+}
